@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slope-lem-2d"
+version = "1.0.0"
+description = "2D slope stability Limit Equilibrium Method (Fellenius & Bishop Simplified) in Python with automatic critical slip circle search and live GIF animation."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Athallah Rafi" }
+]
+keywords = [
+    "geotechnical-engineering",
+    "slope-stability",
+    "limit-equilibrium",
+    "bishop-simplified",
+    "fellenius",
+    "slip-circle",
+    "factor-of-safety",
+    "civil-engineering",
+    "python"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering"
+]
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "Pillow>=10.0"
+]
+
+[project.scripts]
+slope-lem-2d = "slope_lem.__main__:main"
+
+[tool.setuptools]
+packages = ["slope_lem"]

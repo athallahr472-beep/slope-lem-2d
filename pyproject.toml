@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "2D slope stability Limit Equilibrium Method (Fellenius & Bishop Simplified) in Python with automatic critical slip circle search and live GIF animation."
 readme = "README.md"
 license = { file = "LICENSE" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [
     { name = "Athallah Rafi" }
 ]
@@ -29,7 +29,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",

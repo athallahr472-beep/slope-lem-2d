@@ -1,7 +1,7 @@
 # slope-lem-2d
 
 [![CI](https://github.com/athallahr472-beep/slope-lem-2d/actions/workflows/ci.yml/badge.svg)](https://github.com/athallahr472-beep/slope-lem-2d/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 2D **Slope Stability Limit Equilibrium Method (LEM)** in Python — implementing **Fellenius (OMS)** and **Bishop's Simplified Method** with automatic **critical slip circle grid search**, phreatic water table pore pressures, **Latin Modern Math** figures, and a **live 2D search GIF preview**.
